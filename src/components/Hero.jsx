@@ -67,10 +67,29 @@ function Hero() {
             I create stunning web experiences with modern technologies and innovative design.
           </p>
 
-          <div className='flex space-x-4'>
-            <a href="#projects" className='px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-600 transition duration-300'>View Work</a>
-            <a href="#contact" className='px-6 py-3 border-purple border-1 rounded-lg font-medium hover:bg-purple/20 transition decoration-purple-300 duration-300'>Contact Me</a>
-          </div>
+          <div className='flex flex-col md:flex-row gap-4'>
+  <a 
+    href="#projects" 
+    className='px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-600 transition duration-300 text-center'
+  >
+    View Work
+  </a>
+  
+  <a 
+    href="#contact" 
+    className='px-6 py-3 border-purple border rounded-lg font-medium hover:bg-purple/20 transition decoration-purple-300 duration-300 text-center'
+  >
+    Contact Me
+  </a>
+  
+  <a 
+    href={assets.resume} 
+    download 
+    className='px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-600 transition duration-300 text-center decoration-purple-300 cursor-pointer'
+  >
+    Download Resume
+  </a>
+</div>
 
         </div>
         

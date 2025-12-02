@@ -4,10 +4,12 @@ import profileImg from '../assets/IMG-20240905-WA0005-01.jpg';
 import projectImg1 from '../assets/project12.PNG';
 import projectImg2 from '../assets/project22.PNG';
 import projectImg3 from '../assets/project32.PNG';
+import resume from '../assets/PrabalResume.pdf';
 
 
 export const assets = {
     profileImg,
+    resume
 }
 
 
