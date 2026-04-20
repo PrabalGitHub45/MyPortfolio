@@ -27,7 +27,7 @@ const educationData = [
         institution: "Sreebora High School (HS)",
         degree: "WBBSE - Class 10",
         grade: "Percentage - 85.57%",
-        date: "Jan 2016 – Feb 2017",
+        date: "Jan 2017 – Feb 2018",
         location: "Kashiyara, Paschim Medinipur"
     },
 ];
